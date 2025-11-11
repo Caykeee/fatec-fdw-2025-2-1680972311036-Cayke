@@ -1,0 +1,81 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Corpo da página */
+body {
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Estrutura principal */
+.principal {
+    width: 80%;
+    max-width: 900px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Conteúdo principal */
+section {
+    padding: 20px;
+    background-color: #fafafa;
+    border-bottom: 1px solid #ddd;
+}
+
+section p {
+    font-size: 1.1em;
+}
+
+/* Barra lateral */
+aside {
+    padding: 15px 20px;
+    background-color: #e9ecef;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Rodapé */
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #343a40;
+    color: white;
+    padding: 15px 0;
+}
+
+/* Partes do rodapé */
+footer .parte1,
+footer .parte2,
+footer .parte3 {
+    text-align: center;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Efeitos de destaque */
+footer .parte1 p { color: #ffc107; }   /* amarelo */
+footer .parte2 p { color: #17a2b8; }   /* azul claro */
+footer .parte3 p { color: #28a745; }   /* verde */
